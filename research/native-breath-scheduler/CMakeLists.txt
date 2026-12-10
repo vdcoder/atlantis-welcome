@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(atlantis_breath_scheduler_research LANGUAGES CXX)
+enable_testing()
+add_executable(breath_scheduler_tests test_scheduler.cpp)
+target_compile_features(breath_scheduler_tests PRIVATE cxx_std_20)
+add_test(NAME breath_scheduler_tests COMMAND breath_scheduler_tests)
